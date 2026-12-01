@@ -1,0 +1,5 @@
+/target/
+/tools/*.exe
+/tools/*.zip
+
+docs/

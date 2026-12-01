@@ -1,0 +1,16 @@
+[package]
+name = "myt3-downloader"
+version = "0.1.0"
+edition = "2024"
+description = "Desktop audio editor and MP3 exporter built with Rust and GPUI"
+
+[dependencies]
+gpui = { version = "0.2.2", default-features = false, features = ["windows-manifest"] }
+serde = { version = "1", features = ["derive"] }
+ureq = { version = "2.12", features = ["json"] }
+url = "2.5"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
